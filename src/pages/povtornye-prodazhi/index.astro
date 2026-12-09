@@ -45,10 +45,13 @@ const LANGS = ['ru','ua','pl'] as const;
       <Lang lang={l}><InfoBox html={t.intro[l]} /></Lang>
     ))}
 
-    <Tabs buttons={[{ id:'s1', label: t.tabS1.ru }, { id:'s2', label: t.tabS2.ru }, { id:'s3', label: t.tabS3.ru }]}>
+    <Tabs buttons={[{ id:'s1', label: t.tabS1.ru }, { id:'s5', label: t.tabS5.ru }, { id:'s4', label: t.tabS4.ru }, { id:'s6', label: t.tabS6.ru }]}>
       <TabPanel id="s1" first>
         {LANGS.map((l) => (
           <Lang lang={l}><div class="phase-goal" set:html={t.goalS1[l]} /></Lang>
+        ))}
+        {LANGS.map((l) => (
+          <Lang lang={l}><InfoBox html={t.noteS1[l]} /></Lang>
         ))}
         <ScriptLang>
           {LANGS.map((l) => (
@@ -57,50 +60,105 @@ const LANGS = ['ru','ua','pl'] as const;
             </ScriptLangPanel>
           ))}
         </ScriptLang>
+      </TabPanel>
+
+      <TabPanel id="s5">
+        {LANGS.map((l) => (
+          <Lang lang={l}><div class="phase-goal" set:html={t.goalS5[l]} /></Lang>
+        ))}
+        <ScriptLang>
+          {LANGS.map((l) => (
+            <ScriptLangPanel lang={l} idBase="s5">
+              <div set:html={t.s5Body[l]} />
+            </ScriptLangPanel>
+          ))}
+        </ScriptLang>
 
         <Section>
           {LANGS.map((l) => (
             <Lang lang={l}>
-              <div class="section-title">{t.sttlLens[l]}</div>
+              <div class="section-title">{t.sttlS5Msg[l]}</div>
             </Lang>
-          ))}
-          {LANGS.map((l) => (
-            <Lang lang={l}><InfoBox html={t.introLens[l]} /></Lang>
           ))}
           <ScriptLang>
             {LANGS.map((l) => (
-              <ScriptLangPanel lang={l} idBase="lens">
-                <TemplateBox id={`tmpl-lens-${l}`} copyLabel={t.copyLabel[l]} html={t.tmplLens[l]} />
+              <ScriptLangPanel lang={l} idBase="s5msg0">
+                <TemplateBox id={`tmpl-s5msg0-${l}`} copyLabel={t.copyLabel[l]} html={t.tmplS5[l]} />
               </ScriptLangPanel>
             ))}
           </ScriptLang>
         </Section>
       </TabPanel>
 
-      <TabPanel id="s2">
+      <TabPanel id="s4">
         {LANGS.map((l) => (
-          <Lang lang={l}><div class="phase-goal" set:html={t.goalS2[l]} /></Lang>
+          <Lang lang={l}><div class="phase-goal" set:html={t.goalS4[l]} /></Lang>
         ))}
         <ScriptLang>
           {LANGS.map((l) => (
-            <ScriptLangPanel lang={l} idBase="s2">
-              <div set:html={t.s2Body[l]} />
+            <ScriptLangPanel lang={l} idBase="s4">
+              <div set:html={t.s4Body[l]} />
             </ScriptLangPanel>
           ))}
         </ScriptLang>
+
+        <Section>
+          {LANGS.map((l) => (
+            <Lang lang={l}>
+              <div class="section-title">{t.sttlS4Msg[l]}</div>
+            </Lang>
+          ))}
+          <ScriptLang>
+            {LANGS.map((l) => (
+              <ScriptLangPanel lang={l} idBase="s4msg0">
+                <TemplateBox id={`tmpl-s4msg0-${l}`} copyLabel={t.copyLabel[l]} html={t.tmplS4[l]} />
+              </ScriptLangPanel>
+            ))}
+          </ScriptLang>
+        </Section>
+
+        <Section>
+          {LANGS.map((l) => (
+            <Lang lang={l}>
+              <div class="section-title">{t.sttlS4MsgB[l]}</div>
+            </Lang>
+          ))}
+          <ScriptLang>
+            {LANGS.map((l) => (
+              <ScriptLangPanel lang={l} idBase="s4msg1">
+                <TemplateBox id={`tmpl-s4msg1-${l}`} copyLabel={t.copyLabel[l]} html={t.tmplS4b[l]} />
+              </ScriptLangPanel>
+            ))}
+          </ScriptLang>
+        </Section>
       </TabPanel>
 
-      <TabPanel id="s3">
+      <TabPanel id="s6">
         {LANGS.map((l) => (
-          <Lang lang={l}><div class="phase-goal" set:html={t.goalS3[l]} /></Lang>
+          <Lang lang={l}><div class="phase-goal" set:html={t.goalS6[l]} /></Lang>
         ))}
         <ScriptLang>
           {LANGS.map((l) => (
-            <ScriptLangPanel lang={l} idBase="s3">
-              <div set:html={t.s3Body[l]} />
+            <ScriptLangPanel lang={l} idBase="s6">
+              <div set:html={t.s6Body[l]} />
             </ScriptLangPanel>
           ))}
         </ScriptLang>
+
+        <Section>
+          {LANGS.map((l) => (
+            <Lang lang={l}>
+              <div class="section-title">{t.sttlS6Msg[l]}</div>
+            </Lang>
+          ))}
+          <ScriptLang>
+            {LANGS.map((l) => (
+              <ScriptLangPanel lang={l} idBase="s6msg0">
+                <TemplateBox id={`tmpl-s6msg0-${l}`} copyLabel={t.copyLabel[l]} html={t.tmplS6[l]} />
+              </ScriptLangPanel>
+            ))}
+          </ScriptLang>
+        </Section>
       </TabPanel>
     </Tabs>
 
