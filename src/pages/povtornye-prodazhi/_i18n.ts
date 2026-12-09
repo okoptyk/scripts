@@ -11,14 +11,14 @@ export const t = {
   metaStartLabel: { ru: 'Стартовая точка', ua: 'Початкова точка', pl: 'Punkt startowy' } as T,
   metaStart:      { ru: 'По клиенту завершена сделка; создана новая заявка в воронке повторной продажи', ua: 'По клієнту завершено угоду; створено нову заявку у воронці повторного продажу', pl: 'Transakcja z klientem zamknięta; utworzono nowe zgłoszenie w lejku ponownej sprzedaży' } as T,
   metaDeadlineLabel: { ru: 'Дедлайн', ua: 'Дедлайн', pl: 'Termin' } as T,
-  metaDeadline:   { ru: '30 дней после выдачи заказа · 6 месяцев после покупки · замена линз Jai Kudo · акции — по списку', ua: '30 днів після видачі замовлення · 6 місяців після покупки · заміна лінз Jai Kudo · акції — за списком', pl: '30 dni po wydaniu zamówienia · 6 miesięcy po zakupie · wymiana soczewek Jai Kudo · promocje — według listy' } as T,
+  metaDeadline:   { ru: '30 дней после выдачи заказа · 6 месяцев после покупки · 1–1,5 года после покупки · замена линз Jai Kudo · акции — по списку', ua: '30 днів після видачі замовлення · 6 місяців після покупки · 1–1,5 року після покупки · заміна лінз Jai Kudo · акції — за списком', pl: '30 dni po wydaniu zamówienia · 6 miesięcy po zakupie · 1–1,5 roku po zakupie · wymiana soczewek Jai Kudo · promocje — według listy' } as T,
   metaRespLabel:  { ru: 'Ответственный', ua: 'Відповідальний', pl: 'Odpowiedzialny' } as T,
   metaResp:       { ru: 'Продавец-консультант, Менеджер', ua: 'Продавець-консультант, Менеджер', pl: 'Doradca klienta, Menedżer' } as T,
 
   intro: {
-    ru: `Цель этапа — удержать клиента после покупки и вернуть его в салон. У нас четыре блока обзвона — каждый на своей вкладке: обратная связь через 30 дней, бесплатная чистка через 6 месяцев, бесплатная замена линз Jai Kudo и акции. Клиенты для обзвона — в базе обзвона (лист на каждый блок). Норма — не менее 1 часа и 20 клиентов за смену. Результат каждого звонка записываем в базу обзвона и в карточку клиента в CRM.`,
-    ua: `Мета етапу — утримати клієнта після покупки та повернути його до салону. У нас чотири блоки обзвону — кожен на своїй вкладці: зворотний зв'язок через 30 днів, безкоштовне чищення через 6 місяців, безкоштовна заміна лінз Jai Kudo та акції. Клієнти для обзвону — у базі обзвону (аркуш на кожен блок). Норма — не менше 1 години та 20 клієнтів за зміну. Результат кожного дзвінка записуємо в базу обзвону та в картку клієнта в CRM.`,
-    pl: `Cel etapu — utrzymać klienta po zakupie i zachęcić go do powrotu do salonu. Mamy cztery bloki telefonów — każdy w osobnej zakładce: informacja zwrotna po 30 dniach, bezpłatne czyszczenie po 6 miesiącach, bezpłatna wymiana soczewek Jai Kudo oraz promocje. Klienci do obdzwonienia — w bazie telefonów (osobny arkusz na każdy blok). Norma — co najmniej 1 godzina i 20 klientów na zmianę. Wynik każdej rozmowy zapisujemy w bazie telefonów i w karcie klienta w CRM.`,
+    ru: `Цель этапа — удержать клиента после покупки и вернуть его в салон. У нас пять блоков обзвона — каждый на своей вкладке: обратная связь через 30 дней, бесплатная чистка через 6 месяцев, приглашение на осмотр через 1–1,5 года, бесплатная замена линз Jai Kudo и акции. Клиенты для обзвона — в базе обзвона (лист на каждый блок). Норма — не менее 1 часа и 20 клиентов за смену. Результат каждого звонка записываем в базу обзвона и в карточку клиента в CRM.`,
+    ua: `Мета етапу — утримати клієнта після покупки та повернути його до салону. У нас п'ять блоків обзвону — кожен на своїй вкладці: зворотний зв'язок через 30 днів, безкоштовне чищення через 6 місяців, запрошення на огляд через 1–1,5 року, безкоштовна заміна лінз Jai Kudo та акції. Клієнти для обзвону — у базі обзвону (аркуш на кожен блок). Норма — не менше 1 години та 20 клієнтів за зміну. Результат кожного дзвінка записуємо в базу обзвону та в картку клієнта в CRM.`,
+    pl: `Cel etapu — utrzymać klienta po zakupie i zachęcić go do powrotu do salonu. Mamy pięć bloków telefonów — każdy w osobnej zakładce: informacja zwrotna po 30 dniach, bezpłatne czyszczenie po 6 miesiącach, zaproszenie na badanie po 1–1,5 roku, bezpłatna wymiana soczewek Jai Kudo oraz promocje. Klienci do obdzwonienia — w bazie telefonów (osobny arkusz na każdy blok). Norma — co najmniej 1 godzina i 20 klientów na zmianę. Wynik każdej rozmowy zapisujemy w bazie telefonów i w karcie klienta w CRM.`,
   } as T,
 
   tabS1: { ru: '📅 30 дней · Обратная связь', ua: '📅 30 днів · Зворотний звʼязок', pl: '📅 30 dni · Informacja zwrotna' } as T,
@@ -240,6 +240,26 @@ export const t = {
     pl: `[Imię], dzień dobry! Tu salon optyczny OkOptyk. Pół roku temu kupił(a) Pan/Pani u nas okulary — zapraszamy na bezpłatne czyszczenie: zajmie to 5 minut, a okulary będą jak nowe. Kiedy byłoby wygodnie do nas zajrzeć?`,
   } as T,
   sttlS5Msg: { ru: '💬 Если клиент не ответил после 3 попыток — пишем в мессенджер', ua: '💬 Якщо клієнт не відповів після 3 спроб — пишемо в месенджер', pl: '💬 Jeśli klient nie odebrał po 3 próbach — piszemy w komunikatorze' } as T,
+
+  tabS3: { ru: '📅 1–1.5 года · Осмотр', ua: '📅 1–1.5 року · Огляд', pl: '📅 1–1.5 roku · Badanie' } as T,
+
+  goalS3: {
+    ru: `🎯 Цель: закрыть на повторную покупку, так как зрение могло измениться, а линзы могли поцарапаться.`,
+    ua: `🎯 Мета: закрити на повторну купівлю, оскільки зір міг змінитися, а лінзи могли подряпатися.`,
+    pl: `🎯 Cel: domknięcie kolejnej sprzedaży z uwagi na możliwą zmianę wady wzroku lub zużycie (porysowanie) soczewek.`,
+  } as T,
+
+  s3Body: {
+    ru: `<div class="dialogue">
+        <div class="msg consultant"><div class="msg-label">Менеджер</div>[Имя клиента], добрый день! Это [Ваше имя], оптика OkOptyk. Проверила по нашей системе — вы проверяли зрение и обновляли очки ровно год назад.<br><br>По медицинским стандартам, проверку зрения нужно проходить раз в год, даже если кажется, что всё в порядке (глаза адаптируются и мы можем не замечать ухудшений). Плюс за год на линзах появляются микроцарапины.<br><br>Наш оптометрист [Имя врача] принимает на этой неделе. Записать вас на комфортное время, проверим, изменились ли показатели?</div>
+      </div>`,
+    ua: `<div class="dialogue">
+        <div class="msg consultant"><div class="msg-label">Менеджер</div>[Ім'я клієнта], доброго дня! Це [Ваше ім'я], оптика OkOptyk. Перевірила за нашою системою — ви перевіряли зір та оновлювали окуляри рівно рік тому.<br><br>За медичними стандартами, перевірку зору потрібно проходити раз на рік, навіть якщо здається, що все гаразд (очі адаптуються і ми можемо не помічати погіршень). Плюс за рік на лінзах з'являються мікроподряпини.<br><br>Наш оптометрист [Ім'я лікаря] приймає цього тижня. Записати вас на зручний час, перевіримо, чи змінилися показники?</div>
+      </div>`,
+    pl: `<div class="dialogue">
+        <div class="msg consultant"><div class="msg-label">Konsultant</div>Dzień dobry, Panie [Imię] / Pani [Imię]! Z tej strony [Twoje imię], salon optyczny OkOptyk. Sprawdzałam w naszym systemie, że dokładnie rok temu badał(a) Pan/Pani u nas wzrok i wymieniał(a) okulary.<br><br>Zgodnie ze standardami medycznymi, profilaktyczne badanie wzroku warto wykonywać raz w roku – nawet jeśli wydaje się, że wszystko jest w porządku, ponieważ oczy adaptują się do zmian i możemy nie zauważyć pogorszenia widzenia. Ponadto po roku na soczewkach często pojawiają się już mikrozarysowania.<br><br>Nasz optometrysta [Imię lekarza/specjalisty] przyjmuje w tym tygodniu. Czy zapisać Pana/Panią na dogodną godzinę, abyśmy sprawdzili, czy parametry wzroku się nie zmieniły?</div>
+      </div>`,
+  } as T,
 
   tabS6: { ru: '📣 Акции', ua: '📣 Акції', pl: '📣 Promocje' } as T,
 

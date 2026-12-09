@@ -45,7 +45,7 @@ const LANGS = ['ru','ua','pl'] as const;
       <Lang lang={l}><InfoBox html={t.intro[l]} /></Lang>
     ))}
 
-    <Tabs buttons={[{ id:'s1', label: t.tabS1.ru }, { id:'s5', label: t.tabS5.ru }, { id:'s4', label: t.tabS4.ru }, { id:'s6', label: t.tabS6.ru }]}>
+    <Tabs buttons={[{ id:'s1', label: t.tabS1.ru }, { id:'s5', label: t.tabS5.ru }, { id:'s3', label: t.tabS3.ru }, { id:'s4', label: t.tabS4.ru }, { id:'s6', label: t.tabS6.ru }]}>
       <TabPanel id="s1" first>
         {LANGS.map((l) => (
           <Lang lang={l}><div class="phase-goal" set:html={t.goalS1[l]} /></Lang>
@@ -88,6 +88,19 @@ const LANGS = ['ru','ua','pl'] as const;
             ))}
           </ScriptLang>
         </Section>
+      </TabPanel>
+
+      <TabPanel id="s3">
+        {LANGS.map((l) => (
+          <Lang lang={l}><div class="phase-goal" set:html={t.goalS3[l]} /></Lang>
+        ))}
+        <ScriptLang>
+          {LANGS.map((l) => (
+            <ScriptLangPanel lang={l} idBase="s3">
+              <div set:html={t.s3Body[l]} />
+            </ScriptLangPanel>
+          ))}
+        </ScriptLang>
       </TabPanel>
 
       <TabPanel id="s4">
