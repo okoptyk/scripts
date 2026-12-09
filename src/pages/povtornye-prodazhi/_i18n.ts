@@ -332,7 +332,7 @@ export const t = {
   } as T,
   s1Body: {
     ru: `<div class="dialogue">
-        <div class="msg consultant"><div class="msg-label">Менеджер</div>[Имя клиента], добрый день! Это салон оптики [Название]. Вы у нас пару недель назад проверяли зрение и сделали очки. Звоню узнать, как проходит адаптация? Всё ли комфортно, не давит ли оправа, хорошо ли видите?</div>
+        <div class="msg consultant"><div class="msg-label">Менеджер</div>[Имя клиента], добрый день! Это [Ваше имя], салон оптики OkOptyk. Около месяца назад вы забрали у нас очки. Звоню узнать, как проходит адаптация? Всё ли комфортно, не давит ли оправа, хорошо ли видите?</div>
       </div>
       <div class="scenario-header"><span class="scenario-label">Сценарий А</span> Всё отлично</div>
       <div class="dialogue">
@@ -343,7 +343,7 @@ export const t = {
         <div class="msg consultant"><div class="msg-label">Менеджер</div>Хорошо, что сказали! К новым линзам/оправе бывает нужна адаптация, но давайте мы подстрахуемся. Вам удобно будет заглянуть к нам завтра или в [день недели]? Наш мастер/оптометрист посмотрит и всё подправит, это бесплатно и займёт 5 минут.</div>
       </div>`,
     ua: `<div class="dialogue">
-        <div class="msg consultant"><div class="msg-label">Менеджер</div>[Ім'я клієнта], доброго дня! Це салон оптики [Назва]. Ви у нас кілька тижнів тому перевіряли зір і замовляли окуляри. Телефоную дізнатися, як минає адаптація? Чи все комфортно, чи не тисне оправа, чи добре бачите?</div>
+        <div class="msg consultant"><div class="msg-label">Менеджер</div>[Ім'я клієнта], доброго дня! Це [Ваше ім'я], салон оптики OkOptyk. Близько місяця тому ви забрали у нас окуляри. Телефоную дізнатися, як минає адаптація? Чи все комфортно, чи не тисне оправа, чи добре бачите?</div>
       </div>
       <div class="scenario-header"><span class="scenario-label">Сценарій А</span> Усе чудово</div>
       <div class="dialogue">
@@ -354,7 +354,7 @@ export const t = {
         <div class="msg consultant"><div class="msg-label">Менеджер</div>Добре, що сказали! До нових лінз/оправи іноді потрібна адаптація, але давайте ми підстрахуємося. Вам зручно буде завітати до нас завтра чи у [день тижня]? Наш майстер/оптометрист погляне і все підправить, це безкоштовно і займе 5 хвилин.</div>
       </div>`,
     pl: `<div class="dialogue">
-        <div class="msg consultant"><div class="msg-label">Konsultant</div>Dzień dobry, Panie [Imię] / Pani [Imię]! Z tej strony [Twoje imię] z salonu optycznego [Nazwa]. Około miesiąca temu badał(a) Pan/Pani u nas wzrok i zamawiał(a) okulary. Dzwonię, aby zapytać, jak przebiega adaptacja? Czy wszystko jest wygodnie, czy oprawa nigdzie nie uciska i czy dobrze Pan/Pani widzi?</div>
+        <div class="msg consultant"><div class="msg-label">Konsultant</div>Dzień dobry, Panie [Imię] / Pani [Imię]! Z tej strony [Twoje imię] z salonu optycznego OkOptyk. Około miesiąca temu odebrał(a) Pan/Pani u nas okulary. Dzwonię, aby zapytać, jak przebiega adaptacja? Czy wszystko jest wygodnie, czy oprawa nigdzie nie uciska i czy dobrze Pan/Pani widzi?</div>
       </div>
       <div class="scenario-header"><span class="scenario-label">Scenariusz A</span> Wszystko jest super</div>
       <div class="dialogue">
